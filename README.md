@@ -1,16 +1,17 @@
 # inventario
 
-A new Flutter project.
+este proyecto tiene como objetivo imitar y mejorar la forma en la que se hace invenario actualmente
+implementa un conteo automatico de bultos y el peso total calculando la cantidad de estibas contadas
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+
+
+
+
+
+
+este es un proyecto de uso privado para el creador, no se le cedera derecho de descarga a nadie, cualquier prueba requerida
+sera aprobada y realizada de modo que cualquier evidenbcia del funcionamiento sera en video o fotografico
