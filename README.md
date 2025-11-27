@@ -13,5 +13,4 @@ implementa un conteo automatico de bultos y el peso total calculando la cantidad
 
 
 
-este es un proyecto de uso privado para el creador, no se le cedera derecho de descarga a nadie, cualquier prueba requerida
-sera aprobada y realizada de modo que cualquier evidenbcia del funcionamiento sera en video o fotografico
+este es un proyecto de uso privado para el creador y evaluadores del Sena 
